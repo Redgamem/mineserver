@@ -1,0 +1,2 @@
+# mineserver
+apenas entre amigos
